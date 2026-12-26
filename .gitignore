@@ -1,22 +1,5 @@
-# Virtual environments (prevents uploading thousands of dependency files)
-.venv/
-venv/
-env/
-
-# Python cache & compiled files
-__pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
-.ruff_cache/
-
-# Environment variables & local secrets
+.venv
+__pycache__
+*.pyc
 .env
-.env.local
-
-# macOS system files
-.DS_Store
-
-# Editor settings
-.vscode/
-.idea/
+# data

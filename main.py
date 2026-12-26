@@ -15,4 +15,8 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+@app.get("/api/v1/health")
+def health_check():
+    return {"status": "ok"}
+
 app.include_router(issues_router)
